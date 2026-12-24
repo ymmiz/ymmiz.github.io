@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zin Me Me That | Full-Stack Developer</title>
+<meta name="description" content="Zin Me Me That (Zimmy): full-stack developer in Bangkok, Co-Founder of GlowOps.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌸</text></svg>">
+<style>
+:root{--bg:#1d1a3a;--win:#fffaf0;--ink:#231f3d;--soft:#5b5575;--pink:#ff8bb5;--mint:#7fe0c3;--sun:#ffd166;--sky:#8fc7ff;--lav:#c3b1ff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:16px/1.6 ui-rounded,"SF Pro Rounded",Nunito,system-ui,sans-serif;color:var(--ink);overflow-x:hidden;
+ background:var(--bg) linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px) 0 0/28px 28px;
+ background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px)}
+a{color:inherit}
+.wrap{max-width:1040px;margin:auto;padding:0 18px}
+nav{position:sticky;top:10px;z-index:5;max-width:1004px;margin:10px auto 0;width:calc(100% - 36px);background:var(--win);border:3px solid var(--ink);border-radius:14px;box-shadow:5px 5px 0 var(--pink);display:flex;align-items:center;gap:8px;padding:8px 14px;flex-wrap:wrap}
+nav b{margin-right:auto;font-family:ui-monospace,Menlo,monospace}
+nav a{text-decoration:none;font-weight:700;font-size:.92rem;padding:3px 10px;border-radius:8px}
+nav a:hover,nav a:focus-visible{background:var(--sun)}
+.win{background:var(--win);border:3px solid var(--ink);border-radius:16px;box-shadow:8px 8px 0 rgba(0,0,0,.35);overflow:hidden}
+.bar{display:flex;align-items:center;gap:7px;padding:7px 12px;border-bottom:3px solid var(--ink);background:var(--c,var(--lav));font:700 .85rem ui-monospace,Menlo,monospace}
+.bar i{width:12px;height:12px;border-radius:50%;border:2px solid var(--ink);background:var(--win)}
+.bar span{margin-left:6px}
+.body{padding:22px}
+header{display:grid;grid-template-columns:1.25fr .9fr;gap:26px;margin-top:40px;align-items:stretch}
+h1{font-size:clamp(2.3rem,6vw,4rem);line-height:1.05;margin:6px 0 14px;text-shadow:4px 4px 0 var(--sun)}
+.role{display:inline-block;font:700 .95rem ui-monospace,Menlo,monospace;background:var(--mint);border:2px solid var(--ink);border-radius:8px;padding:2px 10px}
+.role::after{content:"▌";animation:caret 1s steps(1) infinite}
+@keyframes caret{50%{opacity:0}}
+p.sub{color:var(--soft);font-size:1.08rem}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.btn{text-decoration:none;font-weight:800;border:3px solid var(--ink);border-radius:12px;padding:9px 20px;background:var(--pink);box-shadow:4px 4px 0 var(--ink);transition:transform .1s,box-shadow .1s}
+.btn.alt{background:var(--sky)}
+.btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
+.stage{display:flex;flex-direction:column;background:#fdffff}
+.say{position:relative;z-index:1;margin:14px 14px 10px;background:#fff;border:3px solid var(--ink);border-radius:14px;padding:9px 14px;font-weight:700;min-height:52px;text-align:center}
+#girl{display:block;width:min(360px,100%);margin:auto auto 0;border:0;background:none;cursor:pointer;padding:0}
+#girl svg{display:block;width:100%}
+.pic{display:block;position:relative;animation:float 5s ease-in-out infinite;transform-origin:bottom center}
+#girl .pic img{display:block;width:100%;height:auto}
+#girl.wave .pic{animation:hop .7s}
+@keyframes float{50%{transform:translateY(-6px)}}
+@keyframes hop{30%{transform:translateY(-18px) rotate(-3deg)}60%{transform:translateY(0) rotate(2deg)}}
+section{margin-top:44px;scroll-margin-top:80px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px}
+.card{border:3px solid var(--ink);border-radius:14px;padding:18px;background:var(--c,#fff);box-shadow:4px 4px 0 var(--ink)}
+.card h3{margin-bottom:6px;line-height:1.3}
+.card ul{padding-left:18px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.tags span{font:700 .75rem ui-monospace,Menlo,monospace;background:#fff;border:2px solid var(--ink);border-radius:7px;padding:1px 8px}
+.card .link{display:inline-block;margin-top:12px;font-weight:800}
+.feature{background:var(--sun);margin-bottom:18px}
+footer{text-align:center;color:#d8d2f5;padding:44px 18px}
+@media(max-width:760px){header{grid-template-columns:1fr;margin-top:26px}.stage{order:-1}#girl{width:250px}nav{position:static}nav b{width:100%}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<nav><b>🌸 zimmy.os</b><a href="#skills">Skills</a><a href="#work">Projects</a><a href="#journey">Journey</a><a href="#contact">Contact</a></nav>
+
+<main class="wrap">
+<header>
+  <div class="win">
+    <div class="bar" style="--c:var(--sky)"><i></i><i></i><i></i><span>about_me.txt</span></div>
+    <div class="body">
+      <span class="role">full_stack_developer</span>
+      <h1>Zin Me Me<br>That</h1>
+      <p class="sub">Call me Zimmy. I build web and mobile apps in Bangkok, and I like turning everyday problems into things people can actually use. Co-Founder and COO of GlowOps.</p>
+      <div class="cta"><a class="btn" href="#work">Open projects</a><a class="btn alt" href="https://github.com/ymmiz" target="_blank" rel="noopener">GitHub</a></div>
+    </div>
+  </div>
+  <div class="win stage">
+    <div class="bar" style="--c:var(--pink)"><i></i><i></i><i></i><span>miki.exe</span></div>
+    <div class="say" id="say" aria-live="polite">Hi, I'm Miki! Click me.</div>
+    <button id="girl" aria-label="Miki, the site's character. Click for a message">
+      <span class="pic"><img src="character-pixel.webp" alt="Pixel art of a girl with long dark hair and headphones, reading at her desk beside a computer" width="1024" height="1024"></span>
+    </button>
+  </div>
+</header>
+
+<section id="skills" class="win" data-say="Here's Zimmy's toolbox!">
+  <div class="bar" style="--c:var(--mint)"><i></i><i></i><i></i><span>skills/</span></div>
+  <div class="body grid">
+    <div class="card" style="--c:#ffe3ee"><h3>🎨 Frontend</h3><p>Friendly, responsive interfaces.</p><div class="tags"><span>React</span><span>Next.js</span><span>Vue</span><span>TypeScript</span><span>Tailwind</span></div></div>
+    <div class="card" style="--c:#e3f1ff"><h3>⚙️ Backend</h3><p>APIs and data layers that stay organised.</p><div class="tags"><span>Node.js</span><span>Spring Boot</span><span>PostgreSQL</span><span>MongoDB</span><span>Firebase</span></div></div>
+    <div class="card" style="--c:#e0f8f0"><h3>☁️ Cloud and DevOps</h3><p>Shipping and keeping things running.</p><div class="tags"><span>AWS</span><span>Terraform</span><span>Docker</span><span>CI/CD</span></div></div>
+    <div class="card" style="--c:#efeaff"><h3>📱 Mobile and QA</h3><p>iOS apps and careful testing.</p><div class="tags"><span>Swift</span><span>UIKit</span><span>Jest</span></div></div>
+  </div>
+</section>
+
+<section id="work" class="win" data-say="Projects time! GlowOps is the star.">
+  <div class="bar" style="--c:var(--sun)"><i></i><i></i><i></i><span>projects/</span></div>
+  <div class="body">
+    <article class="card feature">
+      <h3>⭐ GlowOps</h3>
+      <p>An AI-powered, LINE-first platform that helps beauty and wellness clinics handle bookings, customers, staff and daily operations. Deployed to production and tested with two pilot businesses. Winner of TrueLab Open Innovation Runway 2026.</p>
+      <div class="tags"><span>Next.js</span><span>TypeScript</span><span>Node.js</span><span>PostgreSQL</span><span>LINE API</span><span>AWS</span></div>
+    </article>
+    <div class="grid">
+      <article class="card"><h3>🍓 Berrify</h3><p>Plant care web app with photo uploads, ripeness ranking and watering reminders. I was lead full-stack developer; it won an Outstanding Senior Project Award.</p><div class="tags"><span>Vue 3</span><span>Firebase</span><span>LINE LIFF</span></div><a class="link" href="https://github.com/ymmiz/berrifyApp" target="_blank" rel="noopener">View code →</a></article>
+      <article class="card"><h3>🍱 YumBox</h3><p>Team-built iOS recipe app with favourites, a cooking timer, nearby supermarkets and a home screen widget.</p><div class="tags"><span>Swift</span><span>UIKit</span><span>Google Maps</span></div><a class="link" href="https://github.com/ymmiz/YumBox" target="_blank" rel="noopener">View code →</a></article>
+      <article class="card"><h3>🥗 NutriTrack</h3><p>Nutrition management backend with APIs for meal plans, meal logs, feedback and reports.</p><div class="tags"><span>Java</span><span>Spring Boot</span><span>PostgreSQL</span></div><a class="link" href="https://github.com/ymmiz/Database" target="_blank" rel="noopener">View code →</a></article>
+      <article class="card"><h3>🐶 Pocket Pup</h3><p>Private, installable money tracker for irregular income, expenses and shared bills. Works offline.</p><div class="tags"><span>JavaScript</span><span>PWA</span></div><a class="link" href="https://github.com/ymmiz/pocket-pup" target="_blank" rel="noopener">View code →</a></article>
+    </div>
+  </div>
+</section>
+
+<section id="journey" class="win" data-say="Look how far we've come!">
+  <div class="bar" style="--c:var(--lav)"><i></i><i></i><i></i><span>journey.log</span></div>
+  <div class="body grid">
+    <div class="card"><h3>💼 Experience</h3><ul><li>Co-Founder and COO, GlowOps (Apr 2026 – present)</li><li>Full-stack developer and QA, Theinngu Data Center, part-time (Oct 2026 – present)</li></ul></div>
+    <div class="card"><h3>🎓 Education</h3><ul><li>Bachelor of Computer Science, Assumption University (Jun 2023 – Nov 2026)</li></ul></div>
+    <div class="card"><h3>🏆 Awards</h3><ul><li>TrueLab Open Innovation Runway 2026, winner</li><li>Outstanding Senior Project Award, Berrify (2025)</li></ul></div>
+    <div class="card"><h3>📜 Certificates</h3><ul><li>AWS Cloud Web Application Builder, Operations and Foundations</li><li><a href="https://coursera.org/verify/R5Y05H0FZOBJ" target="_blank" rel="noopener">AI For Everyone, DeepLearning.AI</a></li></ul></div>
+  </div>
+</section>
+
+<section id="contact" class="win" data-say="Say hello! Zimmy would love that.">
+  <div class="bar" style="--c:var(--pink)"><i></i><i></i><i></i><span>new_message</span></div>
+  <div class="body">
+    <h3>Have a role or an idea?</h3>
+    <p class="sub">I speak English and Burmese, plus basic Thai.</p>
+    <div class="cta"><a class="btn" href="mailto:zinmemethet231@gmail.com">Email me</a><a class="btn alt" href="https://github.com/ymmiz" target="_blank" rel="noopener">GitHub</a></div>
+  </div>
+</section>
+</main>
+<footer>Made by Zimmy, with help from Miki 🌸 Bangkok</footer>
+
+<script>
+const girl=document.getElementById('girl'), say=document.getElementById('say');
+const lines=["Welcome to zimmy.os!","Zimmy won a startup competition with GlowOps.","Bugs? We squash them before lunch.","Scroll down to see the projects.","Psst... Zimmy is open to new roles."];
+let i=0;
+girl.onclick=()=>{say.textContent=lines[i++%lines.length];girl.classList.remove('wave');void girl.offsetWidth;girl.classList.add('wave')};
+girl.addEventListener('animationend',e=>{if(e.animationName==='wave')girl.classList.remove('wave')});
+const seen=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&scrollY>100)say.textContent=e.target.dataset.say}),{threshold:.3});
+document.querySelectorAll('section').forEach(s=>seen.observe(s));
+</script>
+</body>
+</html>
